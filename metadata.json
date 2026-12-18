@@ -1,0 +1,6 @@
+{
+  "name": "EMAAN FIT",
+  "description": "A complete personal fitness tracking app with workouts, calendar, nutrition, body weight, reports, and offline support.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
